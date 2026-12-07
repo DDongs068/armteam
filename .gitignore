@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# INDEX01 kit: robot model from the TA stays out of this public repo
+# (copy it in with INDEX01_right_arm_kit/team_code/tools/install_robot_model.sh)
+INDEX01_right_arm_kit/ros2_ws/src/idx_robots/meshes/
+INDEX01_right_arm_kit/ros2_ws/src/idx_robot_moveit_config/config/IDX_Robot.urdf
+# INDEX01 kit: build outputs and run results
+INDEX01_right_arm_kit/ros2_ws/build/
+INDEX01_right_arm_kit/ros2_ws/install/
+INDEX01_right_arm_kit/ros2_ws/log/
+INDEX01_right_arm_kit/results/*
+!INDEX01_right_arm_kit/results/README.txt

@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: idx_robot_moveit_config
+    relative_path: config/IDX_Robot.urdf
+  srdf:
+    relative_path: config/IDX_Robot.srdf
+  package_settings:
+    author_name: Baek_Seungwon
+    author_email: baek0022@hanyang.ac.kr
+    generated_timestamp: 1795681142

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="IDX_Robot">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Import IDX_Robot urdf file -->
+    <xacro:include filename="$(find idx_robot_moveit_config)/config/IDX_Robot.urdf" />
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="IDX_Robot.ros2_control.xacro" />
+
+
+    <xacro:IDX_Robot_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>

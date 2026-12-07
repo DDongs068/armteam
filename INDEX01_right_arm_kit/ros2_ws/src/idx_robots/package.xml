@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>idx_robots</name>
+  <version>0.1.0</version>
+  <description>INDEX01 mesh files (visual and collision), referenced as package://idx_robots/meshes/...</description>
+  <maintainer email="team@example.com">INDEX01 team</maintainer>
+  <license>Coursework use only</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

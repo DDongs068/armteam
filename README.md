@@ -2,6 +2,21 @@
 
 Whole-body reach study for the **INDEX01** upper-body humanoid, built with ROS 2 Jazzy, MoveIt 2 and Gazebo.
 
+## Current kit: `INDEX01_right_arm_kit/`
+
+Everything the team runs now (right-arm reach, arm_only vs arm+waist, stability with ZMP, scenarios S1–S3) lives in
+[`INDEX01_right_arm_kit/`](INDEX01_right_arm_kit/README.md). Its README is the current reference; the sections below
+are the original plan.
+
+The robot model from the TA (`ros2_ws/src/idx_robots/meshes/` and `IDX_Robot.urdf`) is **not in this public repo**.
+After cloning, copy it in from the full kit zip shared inside the team, then build:
+
+```bash
+cd armteam/INDEX01_right_arm_kit
+bash team_code/tools/install_robot_model.sh <path to INDEX01_right_arm_kit_share_<date>.zip>
+cd ros2_ws && source /opt/ros/jazzy/setup.bash && colcon build
+```
+
 ## Goal
 
 Measure in simulation how much larger the region INDEX01's fingertip can reach becomes when the **waist is solved together with the arm** (whole-body control), compared with the arm alone.
